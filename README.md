@@ -28,7 +28,7 @@ AI models are part of the method here, because their estimates are the data. I a
 
 ## Rebuilding the results
 
-Everything can be rebuilt from the saved replies without asking a model anything:
+The estimates and charts can be rebuilt from the saved replies without asking a model anything:
 
 ```sh
 Rscript -e 'install.packages(c("tidyverse", "jsonlite", "ragg", "systemfonts", "svglite", "base64enc"))'
