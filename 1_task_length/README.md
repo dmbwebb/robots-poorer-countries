@@ -46,7 +46,7 @@ I fitted a separate straight line to the log of task length against release date
 
 This only shows what happens if the trend continues for ten more years. It rests on five models, and it measures average progress through a task. A robot that gets 90% of the way through on average may rarely finish.
 
-The [interactive page](https://www.duncan-webb.com/robots-poorer-countries/) shows all the projections and how much they depend on the choices.
+The [interactive page](../docs/index.html) shows all the projections and how much they depend on the choices. To use it, download the file and open it in a browser.
 
 ## How good are the estimates?
 

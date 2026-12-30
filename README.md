@@ -11,7 +11,7 @@ This repository has the prompts, data and code behind the original estimates and
 
 ## Where to find the essay's numbers
 
-- **Task length.** The chart, the 59 seconds and 33 to 100 seconds by hand, the growth of about 2 to 4.5 times a year and the 22-minute projection for 2036 are in [1_task_length](1_task_length). An [interactive page](https://www.duncan-webb.com/robots-poorer-countries/) has the other projections.
+- **Task length.** The chart, the 59 seconds and 33 to 100 seconds by hand, the growth of about 2 to 4.5 times a year and the 22-minute projection for 2036 are in [1_task_length](1_task_length). An [interactive page](docs/index.html) has the other projections. To use it, download the file and open it in a browser.
 - **India.** The chart, and the shares of work robots could do (37% now and 49% in 2036) or do more cheaply (1.7% and 5.7%), are in [2_india_index](2_india_index).
 - **Exports.** The chart, the price ratios, the comparison with China and the effect of asking differently are in [3_export_prices](3_export_prices).
 - **Everything else I calculated** is in [4_footnotes](4_footnotes), including the $1.86 an hour, the 21 million robots, and the shares of workers in white-collar jobs and agriculture.
