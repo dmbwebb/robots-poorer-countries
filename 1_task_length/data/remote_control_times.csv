@@ -1,0 +1,64 @@
+id,set,teleop_seconds,hand_seconds,steps,cut_off,source
+cinnamon,paper,18,,3,False,pi-1 paper Figure 8
+towel,paper,32,,2,False,pi-1 paper Figure 8
+kitchen-tools,paper,144.0,,13,True,pi-1 paper Figure 8
+dish-rack-full,paper,1320,,71,True,pi-1 paper Figure 8
+toothpaste,paper,14,,2,False,pi-1 paper Figure 8
+floss-toothpaste,paper,33,,5,False,pi-1 paper Figure 8
+makeup-bag,paper,96.0,,14,True,pi-1 paper Figure 8
+makeup-away,paper,216.0,,26,True,pi-1 paper Figure 8
+slide-box,paper,15,,1,False,pi-1 paper Figure 8
+box-flaps,paper,32,,8,False,pi-1 paper Figure 8
+red-tape-order,paper,102.0,,8,True,pi-1 paper Figure 8
+packing-table,paper,780,,22,True,pi-1 paper Figure 8
+clip-box,paper,16,,2,False,pi-1 paper Figure 8
+sanitizer,paper,31,,3,False,pi-1 paper Figure 8
+work-trip,paper,102.0,,12,True,pi-1 paper Figure 8
+meeting-notes,paper,1260,,102,True,pi-1 paper Figure 8
+green-notebook,paper,25,,2,False,pi-1 paper Figure 8
+sweater,paper,42,,2,False,pi-1 paper Figure 8
+teacher-desk,paper,120,,12,True,pi-1 paper Figure 8
+whiteboard,paper,1800,,37,True,pi-1 paper Figure 8
+cake-display,paper,17,,3,False,pi-1 paper Figure 8
+front-counter,paper,60,,11,True,pi-1 paper Figure 8
+back-counter-closing,paper,66.0,,22,True,pi-1 paper Figure 8
+back-counter-night,paper,306.0,,12,True,pi-1 paper Figure 8
+pepper-shaker,paper,18,,3,False,pi-1 paper Figure 8
+dinner-for-two,paper,44,,12,True,pi-1 paper Figure 8
+happy-hour,paper,90.0,,14,True,pi-1 paper Figure 8
+party-of-two,paper,1260,,103,True,pi-1 paper Figure 8
+pegboard,paper,18,,2,False,pi-1 paper Figure 8
+bench-tidy,paper,40,,5,False,pi-1 paper Figure 8
+drilling-tools,paper,138.0,,12,True,pi-1 paper Figure 8
+drilling-packup,paper,228.0,,12,True,pi-1 paper Figure 8
+organizer-drawer,paper,12,,1,False,pi-1 paper Figure 6
+push-pins,paper,30,,2,False,pi-1 paper Figure 6
+mixing-bowl,paper,60,,3,False,pi-1 paper Figure 6
+student-desk,paper,198.0,,10,True,pi-1 paper Figure 6
+battery-packing,website,39.6,,,False,pi.website/blog/pi1
+drill-case-closing,website,18.9,,,False,pi.website/blog/pi1
+napkin-fold,website,25.1,,,False,pi.website/blog/pi1
+paint-cleanup,website,29.9,,,False,pi.website/blog/pi1
+makeup-bag-unzip,website,37.2,,,False,pi.website/blog/pi1
+tape-order-packing,website,20.7,,,False,pi.website/blog/pi1
+counter-bussing,website,21.3,,,False,pi.website/blog/pi1
+plate-stacking,website,18.8,,,False,pi.website/blog/pi1
+dish-putaway,website,67.5,,,False,pi.website/blog/pi1
+desk-supply-putaway,website,84.7,,,False,pi.website/blog/pi1
+card-case-pickup,website,10.9,,,False,pi.website/blog/pi1
+tape-roll-pickup,website,5.8,,,False,pi.website/blog/pi1
+granola-bar-in-bowl,website,25.0,,,False,pi.website/blog/pi1
+essential-oil-pickup,website,12.5,,,False,pi.website/blog/pi1
+folder-closing,website,15.9,,,False,pi.website/blog/pi1
+notebook-stacking,website,38.1,,,False,pi.website/blog/pi1
+cleaning-bucket-packing,website,27.7,,,False,pi.website/blog/pi1
+snack-trash-cleanup,website,19.9,,,False,pi.website/blog/pi1
+file-putaway,website,14.6,,,False,pi.website/blog/pi1
+croissant-plating,website,17.5,,,False,pi.website/blog/pi1
+tongs-bussing,website,20.5,,,False,pi.website/blog/pi1
+to-go-box-packing,website,29.8,,,False,pi.website/blog/pi1
+gello-hat,gello,21.4,3.3,,False,GELLO Figure 6 (arXiv 2309.13037)
+gello-mask,gello,33.5,3.6,,False,GELLO Figure 6 (arXiv 2309.13037)
+gello-banana,gello,27.8,4.0,,False,GELLO Figure 6 (arXiv 2309.13037)
+gello-towel,gello,24.6,3.5,,False,GELLO Figure 6 (arXiv 2309.13037)
+gello-usb,gello,41.3,3.3,,False,GELLO Figure 6 (arXiv 2309.13037)

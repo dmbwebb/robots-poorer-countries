@@ -1,0 +1,53 @@
+place,breakdown,category,year,employment_thousands
+China,occupation,Total,2025,728730.647
+China,occupation,1. Managers,2025,14663.365
+China,occupation,2. Professionals,2025,65897.427
+China,occupation,3. Technicians and associate professionals,2025,16224.433
+China,occupation,4. Clerical support workers,2025,32352.555
+China,occupation,5. Service and sales workers,2025,79934.248
+China,occupation,7. Craft and related trades workers,2025,89642.224
+China,occupation,"8. Plant and machine operators, and assemblers",2025,49641.749
+China,occupation,"96. Elementary occupations and skilled agricultural, forestry and fishery workers",2025,380374.647
+United States of America,occupation,Total,2025,169834.57
+United States of America,occupation,1. Managers,2025,19867.047
+United States of America,occupation,2. Professionals,2025,39063.647
+United States of America,occupation,3. Technicians and associate professionals,2025,30185.016
+United States of America,occupation,4. Clerical support workers,2025,14049.726
+United States of America,occupation,5. Service and sales workers,2025,24991.031
+United States of America,occupation,7. Craft and related trades workers,2025,13839.099
+United States of America,occupation,"8. Plant and machine operators, and assemblers",2025,9534.097
+United States of America,occupation,"96. Elementary occupations and skilled agricultural, forestry and fishery workers",2025,18304.909
+Low income,occupation,Total,2025,264057.25
+Low income,occupation,1. Managers,2025,3992.504
+Low income,occupation,2. Professionals,2025,10376.21
+Low income,occupation,3. Technicians and associate professionals,2025,4822.266
+Low income,occupation,4. Clerical support workers,2025,2612.628
+Low income,occupation,5. Service and sales workers,2025,37599.663
+Low income,occupation,7. Craft and related trades workers,2025,17160.363
+Low income,occupation,"8. Plant and machine operators, and assemblers",2025,8377.04
+Low income,occupation,"96. Elementary occupations and skilled agricultural, forestry and fishery workers",2025,179116.576
+Lower-middle income,occupation,Total,2025,1168263.127
+Lower-middle income,occupation,1. Managers,2025,29727.995
+Lower-middle income,occupation,2. Professionals,2025,67302.155
+Lower-middle income,occupation,3. Technicians and associate professionals,2025,35345.106
+Lower-middle income,occupation,4. Clerical support workers,2025,25024.666
+Lower-middle income,occupation,5. Service and sales workers,2025,197889.551
+Lower-middle income,occupation,7. Craft and related trades workers,2025,141629.878
+Lower-middle income,occupation,"8. Plant and machine operators, and assemblers",2025,77490.702
+Lower-middle income,occupation,"96. Elementary occupations and skilled agricultural, forestry and fishery workers",2025,593853.073
+Upper-middle income,occupation,Total,2025,1469951.818
+Upper-middle income,occupation,1. Managers,2025,40195.863
+Upper-middle income,occupation,2. Professionals,2025,140170.524
+Upper-middle income,occupation,3. Technicians and associate professionals,2025,63139.71
+Upper-middle income,occupation,4. Clerical support workers,2025,75874.125
+Upper-middle income,occupation,5. Service and sales workers,2025,242228.525
+Upper-middle income,occupation,7. Craft and related trades workers,2025,181228.157
+Upper-middle income,occupation,"8. Plant and machine operators, and assemblers",2025,119898.474
+Upper-middle income,occupation,"96. Elementary occupations and skilled agricultural, forestry and fishery workers",2025,607216.439
+Low income,sector,Total,2025,264057.25
+Low income,sector,Agriculture,2025,152969.812
+Low income,sector,Manufacturing,2025,13122.876
+Low income,sector,Construction,2025,8740.551
+Low income,sector,"Mining and quarrying; Electricity, gas and water supply",2025,4250.457
+Low income,sector,"Trade, Transportation, Accommodation and Food, and Business and Administrative Services",2025,48317.848
+Low income,sector,"Public Administration, Community, Social and other Services and Activities",2025,36655.706

@@ -1,0 +1,401 @@
+job,label,sector,area,year,weight_pct,technically_feasible_pct,economically_feasible_pct
+D01,Building labourer,Construction,rural,2026,5.281832,40.63,0.0
+D02,Rice grower,Agriculture,rural,2026,2.699172,57.11,14.435
+D03,Wheat farming,Agriculture,rural,2026,2.136769,55.13,0.0
+D04,Dairy farmer,Agriculture,rural,2026,2.099471,54.28,0.0
+D05,Mixed crop and livestock farming,Agriculture,rural,2026,1.663049,55.14,0.0
+D06,Family rice farm helper,Agriculture,rural,2026,1.290259,59.985,0.0
+D07,Mixed crop and livestock farming,Agriculture,rural,2026,1.184746,59.47,0.74
+D08,Building site labour,Construction,urban,2026,1.174764,44.64,0.0
+D09,Non-basmati rice farm labour,Agriculture,rural,2026,1.062349,71.74,13.9
+D10,Wheat farming,Agriculture,rural,2026,0.959318,58.86,1.54
+D11,Contract farm services,Agriculture,rural,2026,0.948011,65.97,12.24
+D12,Specialist staple food retail,Trade and hospitality,rural,2026,0.791339,29.01,0.0
+D13,Custom tailoring,Industry,rural,2026,0.546993,23.3,0.0
+D14,Structural building trades,Construction,rural,2026,0.535548,40.69,0.0
+D15,Sheep and goat farming,Agriculture,rural,2026,0.521727,24.633,0.0
+D16,Sugar cane farming,Agriculture,rural,2026,0.513243,52.75,1.11
+D17,Cotton farming,Agriculture,rural,2026,0.512822,61.71,0.0
+D18,Other cereal farming,Agriculture,rural,2026,0.507018,60.5,8.96
+D19,Urban passenger transport,Transport,urban,2026,0.453112,45.845,0.0
+D20,Wheat farm labour,Agriculture,rural,2026,0.440065,74.42,24.59
+D21,Cotton farming,Agriculture,rural,2026,0.428504,56.495,3.2
+D22,Cotton farm labour,Agriculture,rural,2026,0.423191,65.57,0.0
+D23,Domestic cleaning and help,Other services,urban,2026,0.417726,38.49,0.0
+D24,General food shop,Trade and hospitality,rural,2026,0.398869,30.51,0.0
+D25,Millet farming,Agriculture,rural,2026,0.39379,57.51,1.95
+D26,Non-basmati rice farming,Agriculture,rural,2026,0.384244,56.35,8.12
+D27,Freight truck driving,Transport,rural,2026,0.382381,30.61,0.0
+D28,Primary teaching,"Education, health and government",rural,2026,0.377939,1.29,0.0
+D29,Custom tailoring,Industry,urban,2026,0.373498,18.73,0.0
+D30,Specialist staple food retail,Trade and hospitality,urban,2026,0.370307,37.645,0.0
+D31,Taxi driving,Transport,urban,2026,0.36748,43.865,0.0
+D32,Taxi driving,Transport,rural,2026,0.365566,16.97,0.0
+D33,Subsistence rice farming,Agriculture,rural,2026,0.364339,56.75,1.5
+D34,Urban passenger transport,Transport,rural,2026,0.335311,24.83,0.0
+D35,Cow or buffalo dairy farming,Agriculture,rural,2026,0.319598,61.015,0.0
+D36,Structural building trades,Construction,rural,2026,0.313033,32.1,0.0
+D37,Other vegetable farming,Agriculture,rural,2026,0.29542,51.255,0.0
+D38,Bidi making,Industry,rural,2026,0.294662,54.804,0.0
+D39,Brickmaking labour,Industry,rural,2026,0.288511,71.995,0.0
+D40,Hair and beauty services,Other services,rural,2026,0.278272,7.1,0.0
+B01,Farm labourer,Agriculture,rural,2026,2.99798,63.08,2.4
+B02,Crop farming,Agriculture,rural,2026,2.670632,61.5,2.22
+B03,Crop farming,Agriculture,rural,2026,2.589443,49.26,2.84
+B04,Shop owner,Trade and hospitality,urban,2026,1.48783,20.77,0.0
+B05,Shopkeeping,Trade and hospitality,rural,2026,1.44709,16.89,0.0
+B06,Shop employee,Trade and hospitality,urban,2026,1.093235,28.23,0.0
+B07,Animal farming,Agriculture,rural,2026,0.962773,39.19,0.0
+B08,Shop sales,Trade and hospitality,rural,2026,0.753985,26.28,0.0
+B09,Crop farming,Agriculture,rural,2026,0.604125,37.87,3.5
+B10,Building site labour,Construction,rural,2026,0.592024,43.47,0.0
+B11,Software developer,Other services,urban,2026,0.560984,0.0,0.0
+B12,Light vehicle driving,Transport,rural,2026,0.54114,22.25,0.0
+B13,Subsistence crop farming,Agriculture,rural,2026,0.500708,51.38,2.52
+B14,Subsistence crop farming,Agriculture,rural,2026,0.491572,60.71,1.52
+B15,Shop sales,Trade and hospitality,urban,2026,0.484784,33.16,2.68
+B16,Subsistence livestock farming,Agriculture,rural,2026,0.440756,42.345,0.0
+B17,Shop sales,Trade and hospitality,rural,2026,0.433488,36.085,0.0
+B18,Crop farming,Agriculture,urban,2026,0.394649,50.98,2.92
+B19,Street and market sales,Trade and hospitality,urban,2026,0.3864,23.71,0.0
+B20,Primary and early education,"Education, health and government",urban,2026,0.383297,1.65,0.0
+B21,Street and market sales,Trade and hospitality,rural,2026,0.36435,24.37,0.0
+B22,Secondary teaching,"Education, health and government",urban,2026,0.360816,2.025,0.0
+B23,Civil construction labour,Construction,rural,2026,0.352154,62.14,7.32
+B24,Light vehicle driving,Transport,rural,2026,0.322325,27.545,0.0
+B25,Mixed farming,Agriculture,rural,2026,0.31554,56.57,2.22
+B26,Secondary teaching,"Education, health and government",rural,2026,0.308019,2.135,0.0
+B27,Farm labour,Agriculture,urban,2026,0.295581,63.785,3.16
+B28,Mixed farming,Agriculture,rural,2026,0.290465,58.23,1.46
+B29,Animal farming,Agriculture,rural,2026,0.275856,33.213,0.0
+B30,Public protective services,"Education, health and government",urban,2026,0.275708,11.01,0.0
+B31,Garment trades,Industry,urban,2026,0.262947,39.505,6.72
+B32,Light vehicle driving,Transport,urban,2026,0.2605,25.765,0.0
+B33,Shopkeeping,Trade and hospitality,urban,2026,0.243819,12.85,0.0
+B34,Public protective services,"Education, health and government",rural,2026,0.241477,12.18,0.0
+B35,Animal farming,Agriculture,urban,2026,0.241415,49.69,0.0
+B36,Farm labour,Agriculture,rural,2026,0.230817,52.16,3.6
+B37,Private security,Other services,urban,2026,0.227627,16.795,0.0
+B38,Light vehicle driving,Transport,urban,2026,0.223005,39.69,0.0
+B39,Painting and building cleaning,Construction,rural,2026,0.222173,42.2,0.0
+B40,Subsistence mixed farming,Agriculture,rural,2026,0.213665,50.96,1.46
+B41,Textile machine operation,Industry,urban,2026,0.203782,38.46,4.26
+B42,Truck and bus driving,Transport,urban,2026,0.192208,28.27,0.0
+B43,Vehicle repair,Trade and hospitality,urban,2026,0.176669,6.94,0.0
+B44,Vehicle repair,Trade and hospitality,rural,2026,0.16933,8.54,0.0
+B45,Other retail sales,Trade and hospitality,urban,2026,0.168413,27.17,0.0
+B46,Building finishing,Construction,rural,2026,0.161233,31.42,0.0
+B47,Higher education teaching,"Education, health and government",urban,2026,0.160332,1.03,0.0
+B48,Food service cooking,Trade and hospitality,urban,2026,0.159857,37.9,0.0
+B49,Crop farming,Agriculture,rural,2026,0.159034,62.663,17.99
+B50,Garment trades,Industry,rural,2026,0.157563,39.38,0.0
+B51,Structural building trades,Construction,urban,2026,0.155527,40.02,0.0
+B52,Food service cooking,Trade and hospitality,rural,2026,0.154194,47.29,0.0
+B53,Building finishing,Construction,rural,2026,0.154033,30.52,0.0
+B54,Domestic cleaning and help,Other services,rural,2026,0.152343,29.17,0.0
+B55,Painting and building cleaning,Construction,urban,2026,0.152204,45.28,0.0
+B56,Primary and early education,"Education, health and government",rural,2026,0.147947,1.37,0.0
+B57,Household cooking,Other services,urban,2026,0.147328,37.92,0.0
+B58,Crop farming,Agriculture,urban,2026,0.146217,55.19,1.4
+B59,Vehicle repair,Trade and hospitality,rural,2026,0.145676,8.58,0.0
+B60,Associate nursing and midwifery,"Education, health and government",rural,2026,0.145246,4.29,0.0
+B61,Hair and beauty services,Other services,urban,2026,0.144683,8.915,0.0
+B62,Truck and bus driving,Transport,rural,2026,0.139635,29.065,0.0
+B63,Textile handicrafts,Industry,rural,2026,0.138262,63.3,55.62
+B64,School cooking,"Education, health and government",rural,2026,0.13642,47.54,3.5
+B65,Truck and bus driving,Transport,rural,2026,0.132028,16.68,0.0
+B66,Subsistence mixed farming,Agriculture,rural,2026,0.129581,53.611,1.096
+B67,Wholesale sales,Trade and hospitality,urban,2026,0.129283,20.076,0.0
+B68,Wholesale shopkeeping,Trade and hospitality,urban,2026,0.127275,13.95,0.0
+B69,Household security,Other services,urban,2026,0.126434,22.175,0.0
+B70,Fishing and aquaculture,Agriculture,rural,2026,0.126206,26.91,0.0
+B71,Other retail sales,Trade and hospitality,rural,2026,0.122156,26.07,0.0
+B72,Handicrafts,Industry,urban,2026,0.119232,46.99,0.0
+B73,Household driving,Other services,urban,2026,0.117115,37.625,0.0
+B74,Government office work,"Education, health and government",urban,2026,0.116309,8.014,0.0
+B75,Private security,Other services,rural,2026,0.116232,21.62,0.0
+B76,Vehicle repair,Trade and hospitality,urban,2026,0.115642,6.755,0.0
+B77,Shopkeeping,Trade and hospitality,rural,2026,0.113264,17.12,0.0
+B78,Retail management,Trade and hospitality,urban,2026,0.109387,9.19,0.0
+B79,Street food sales,Trade and hospitality,urban,2026,0.107714,28.9,0.0
+B80,Nursing and midwifery,"Education, health and government",urban,2026,0.106486,4.42,0.0
+B81,Food outlet sales,Trade and hospitality,rural,2026,0.106233,41.63,0.0
+B82,Legal services,Other services,urban,2026,0.103234,1.02,0.0
+B83,Non-food street vending,Trade and hospitality,urban,2026,0.102573,16.41,0.0
+B84,Metalwork and welding,Industry,rural,2026,0.10172,51.29,6.5
+B85,Associate nursing and midwifery,"Education, health and government",urban,2026,0.101439,6.46,0.0
+B86,Food service cooking,Trade and hospitality,rural,2026,0.099358,41.96,0.0
+B87,Building site labour,Construction,urban,2026,0.09914,41.63,3.36
+B88,Food factory labour,Industry,rural,2026,0.096692,67.971,11.308
+B89,Non-food street vending,Trade and hospitality,rural,2026,0.096593,16.925,0.0
+B90,Domestic cleaning and help,Other services,urban,2026,0.096345,27.075,0.0
+B91,Basic metals factory labour,Industry,urban,2026,0.09571,57.37,0.0
+B92,Garment trades,Industry,rural,2026,0.094782,34.819,3.824
+B93,Other retail sales,Trade and hospitality,rural,2026,0.092141,29.885,0.0
+B94,Wholesale handling and storage,Trade and hospitality,rural,2026,0.092005,63.16,1.42
+B95,Painting and building cleaning,Construction,rural,2026,0.091687,25.765,0.0
+B96,Tellers and money collectors,Other services,urban,2026,0.091537,20.64,16.66
+B97,Medical practice,"Education, health and government",urban,2026,0.091025,2.11,0.0
+B98,Municipal refuse work,"Education, health and government",urban,2026,0.090791,45.34,0.0
+B99,Tobacco processing,Industry,urban,2026,0.090012,51.1,6.23
+B100,Textile factory labour,Industry,urban,2026,0.089789,55.04,0.0
+B101,Street food sales,Trade and hospitality,rural,2026,0.089132,35.65,0.0
+B102,Wholesale shopkeeping,Trade and hospitality,rural,2026,0.088673,20.51,0.0
+B103,Government office work,"Education, health and government",rural,2026,0.088205,7.95,0.0
+B104,Garment trades,Industry,urban,2026,0.088109,36.74,9.43
+B105,Hair and beauty services,Other services,urban,2026,0.087822,9.07,0.0
+B106,Wholesale management,Trade and hospitality,urban,2026,0.087544,4.43,0.0
+B107,Community nursing and midwifery,"Education, health and government",rural,2026,0.087086,3.29,0.0
+B108,Handicrafts,Industry,rural,2026,0.086125,48.62,7.44
+B109,Crop farming,Agriculture,rural,2026,0.083966,56.31,3.9
+B110,Structural building trades,Construction,urban,2026,0.083163,29.17,0.0
+S01,Metalworks supervisor,Industry,urban,2026,0.67371,11.91,0.0
+S02,Paramedical practitioner,"Education, health and government",rural,2026,0.67371,12.49,0.0
+S03,Household security,Other services,rural,2026,0.67371,33.64,0.0
+S04,Financial services,Other services,urban,2026,0.67371,0.05,0.0
+S05,Metal door and window trades,Industry,rural,2026,0.67371,33.55,0.0
+S06,Software for data processing,Other services,rural,2026,0.67371,0.58,0.0
+S07,Printing trades,Industry,urban,2026,0.67371,19.89,0.0
+S08,Education office work,"Education, health and government",rural,2026,0.67371,5.44,0.0
+S09,Household painting and cleaning,Other services,urban,2026,0.67371,28.86,0.0
+S10,Coal power plant labour,Industry,rural,2026,0.67371,39.0,0.0
+S11,Custom tailoring,Industry,urban,2026,0.67371,21.94,0.0
+S12,Event waiting and bar work,Trade and hospitality,urban,2026,0.67371,23.17,0.0
+S13,Bamboo or reed basketry,Industry,rural,2026,0.67371,31.32,0.0
+S14,Heavy driving in rice farming,Agriculture,rural,2026,0.67371,38.28,0.0
+S15,Textile office work,Industry,rural,2026,0.67371,8.844,0.0
+S16,Event cooking,Trade and hospitality,rural,2026,0.67371,31.788,3.0
+S17,Cybercafé keyboard services,Other services,rural,2026,0.67371,9.6,0.0
+S18,Government driving,"Education, health and government",urban,2026,0.67371,24.24,0.0
+S19,Construction management,Construction,rural,2026,0.67371,9.67,0.0
+S20,Light freight driving,Transport,urban,2026,0.67371,35.34,0.0
+S21,Rubber and plastics labour,Industry,urban,2026,0.67371,62.51,7.74
+S22,Meat and fish preparation,Trade and hospitality,urban,2026,0.67371,25.05,0.0
+S23,Structural building trades,Construction,urban,2026,0.67371,34.83,2.1
+S24,Public regulatory work,"Education, health and government",urban,2026,0.67371,1.781,0.625
+S25,Communication equipment repair,Other services,urban,2026,0.67371,15.14,0.0
+S26,Plastics machine operation,Industry,urban,2026,0.67371,55.54,9.0
+S27,Secondary school office work,"Education, health and government",rural,2026,0.67371,2.52,0.0
+S28,Wholesale food sales,Trade and hospitality,urban,2026,0.67371,30.38,0.0
+S29,Tobacco and paan wholesale,Trade and hospitality,rural,2026,0.67371,26.24,0.0
+S30,Hair products finance work,Industry,urban,2026,0.67371,1.65,0.0
+S31,Rainwear factory labour,Industry,urban,2026,0.67371,53.51,3.52
+S32,Garment machine operation,Industry,rural,2026,0.67371,29.02,2.34
+S33,Building supply administration,Trade and hospitality,urban,2026,0.67371,4.13,0.0
+S34,Motorcycle sales agency,Trade and hospitality,rural,2026,0.67371,4.94,0.0
+S35,Building project management,Construction,urban,2026,0.67371,7.71,0.0
+S36,Mixed farming in construction,Construction,rural,2026,0.67371,49.89,2.16
+S37,Scrap and waste work,Trade and hospitality,rural,2026,0.67371,25.7,0.0
+S38,Produce handling and storage,Trade and hospitality,urban,2026,0.67371,46.11,0.0
+S39,Recruitment office support,Other services,urban,2026,0.67371,3.19,0.0
+S40,Stone quarry machinery,Industry,urban,2026,0.67371,49.49,0.0
+S41,Farm labour,Agriculture,rural,2026,0.67371,61.62,11.5
+S42,Legislative and senior public office,"Education, health and government",urban,2026,0.67371,0.41,0.24
+S43,Construction woodworking,Construction,rural,2026,0.67371,31.92,5.3
+S44,Cosmetics factory labour,Industry,urban,2026,0.67371,59.05,0.0
+S45,Bookkeeping and accounts,Other services,urban,2026,0.67371,2.36,0.0
+S46,Real estate secretarial services,Other services,urban,2026,0.67371,3.81,0.0
+S47,Jewellery sales,Trade and hospitality,urban,2026,0.67371,11.14,0.0
+S48,Garment trades,Industry,urban,2026,0.67371,36.74,0.0
+S49,Freight collections,Transport,urban,2026,0.67371,8.62,0.0
+S50,Hotel cleaning and laundry,Trade and hospitality,rural,2026,0.67371,40.56,0.0
+D01,Building labourer,Construction,rural,2036,5.281832,59.29,0.0
+D02,Rice grower,Agriculture,rural,2036,2.699172,68.645,36.585
+D03,Wheat farming,Agriculture,rural,2036,2.136769,66.72,1.56
+D04,Dairy farmer,Agriculture,rural,2036,2.099471,65.125,0.0
+D05,Mixed crop and livestock farming,Agriculture,rural,2036,1.663049,63.38,1.52
+D06,Family rice farm helper,Agriculture,rural,2036,1.290259,71.175,16.93
+D07,Mixed crop and livestock farming,Agriculture,rural,2036,1.184746,69.97,11.17
+D08,Building site labour,Construction,urban,2036,1.174764,65.27,13.96
+D09,Non-basmati rice farm labour,Agriculture,rural,2036,1.062349,75.52,15.62
+D10,Wheat farming,Agriculture,rural,2036,0.959318,69.29,16.05
+D11,Contract farm services,Agriculture,rural,2036,0.948011,69.77,12.3
+D12,Specialist staple food retail,Trade and hospitality,rural,2036,0.791339,40.955,0.0
+D13,Custom tailoring,Industry,rural,2036,0.546993,35.66,0.0
+D14,Structural building trades,Construction,rural,2036,0.535548,47.36,0.0
+D15,Sheep and goat farming,Agriculture,rural,2036,0.521727,43.614,0.0
+D16,Sugar cane farming,Agriculture,rural,2036,0.513243,66.56,3.99
+D17,Cotton farming,Agriculture,rural,2036,0.512822,67.54,4.98
+D18,Other cereal farming,Agriculture,rural,2036,0.507018,66.115,17.28
+D19,Urban passenger transport,Transport,urban,2036,0.453112,65.95,16.585
+D20,Wheat farm labour,Agriculture,rural,2036,0.440065,77.17,46.98
+D21,Cotton farming,Agriculture,rural,2036,0.428504,72.455,3.32
+D22,Cotton farm labour,Agriculture,rural,2036,0.423191,81.35,49.59
+D23,Domestic cleaning and help,Other services,urban,2036,0.417726,63.61,23.5
+D24,General food shop,Trade and hospitality,rural,2036,0.398869,44.735,0.0
+D25,Millet farming,Agriculture,rural,2036,0.39379,68.93,7.18
+D26,Non-basmati rice farming,Agriculture,rural,2036,0.384244,55.69,3.2
+D27,Freight truck driving,Transport,rural,2036,0.382381,59.645,0.0
+D28,Primary teaching,"Education, health and government",rural,2036,0.377939,6.35,0.0
+D29,Custom tailoring,Industry,urban,2036,0.373498,26.36,0.0
+D30,Specialist staple food retail,Trade and hospitality,urban,2036,0.370307,43.85,2.34
+D31,Taxi driving,Transport,urban,2036,0.36748,78.96,20.08
+D32,Taxi driving,Transport,rural,2036,0.365566,59.795,0.0
+D33,Subsistence rice farming,Agriculture,rural,2036,0.364339,67.35,14.05
+D34,Urban passenger transport,Transport,rural,2036,0.335311,61.825,0.0
+D35,Cow or buffalo dairy farming,Agriculture,rural,2036,0.319598,61.67,0.0
+D36,Structural building trades,Construction,rural,2036,0.313033,48.76,1.44
+D37,Other vegetable farming,Agriculture,rural,2036,0.29542,57.94,2.8
+D38,Bidi making,Industry,rural,2036,0.294662,66.312,14.55
+D39,Brickmaking labour,Industry,rural,2036,0.288511,81.22,4.25
+D40,Hair and beauty services,Other services,rural,2036,0.278272,21.93,0.0
+B01,Farm labourer,Agriculture,rural,2036,2.99798,67.32,6.87
+B02,Crop farming,Agriculture,rural,2036,2.670632,69.5,2.25
+B03,Crop farming,Agriculture,rural,2036,2.589443,56.07,5.14
+B04,Shop owner,Trade and hospitality,urban,2036,1.48783,37.36,0.0
+B05,Shopkeeping,Trade and hospitality,rural,2036,1.44709,32.06,0.0
+B06,Shop employee,Trade and hospitality,urban,2036,1.093235,45.06,0.0
+B07,Animal farming,Agriculture,rural,2036,0.962773,54.685,0.0
+B08,Shop sales,Trade and hospitality,rural,2036,0.753985,38.36,0.0
+B09,Crop farming,Agriculture,rural,2036,0.604125,48.13,14.95
+B10,Building site labour,Construction,rural,2036,0.592024,58.67,5.18
+B11,Software developer,Other services,urban,2036,0.560984,0.0,0.0
+B12,Light vehicle driving,Transport,rural,2036,0.54114,48.585,0.0
+B13,Subsistence crop farming,Agriculture,rural,2036,0.500708,64.27,11.04
+B14,Subsistence crop farming,Agriculture,rural,2036,0.491572,63.81,1.48
+B15,Shop sales,Trade and hospitality,urban,2036,0.484784,38.46,0.0
+B16,Subsistence livestock farming,Agriculture,rural,2036,0.440756,60.665,0.0
+B17,Shop sales,Trade and hospitality,rural,2036,0.433488,40.655,0.0
+B18,Crop farming,Agriculture,urban,2036,0.394649,63.16,15.32
+B19,Street and market sales,Trade and hospitality,urban,2036,0.3864,41.15,0.0
+B20,Primary and early education,"Education, health and government",urban,2036,0.383297,9.54,0.0
+B21,Street and market sales,Trade and hospitality,rural,2036,0.36435,47.18,0.0
+B22,Secondary teaching,"Education, health and government",urban,2036,0.360816,6.225,0.0
+B23,Civil construction labour,Construction,rural,2036,0.352154,67.08,34.95
+B24,Light vehicle driving,Transport,rural,2036,0.322325,58.285,14.83
+B25,Mixed farming,Agriculture,rural,2036,0.31554,61.67,8.36
+B26,Secondary teaching,"Education, health and government",rural,2036,0.308019,9.55,0.0
+B27,Farm labour,Agriculture,urban,2036,0.295581,65.805,14.61
+B28,Mixed farming,Agriculture,rural,2036,0.290465,63.71,1.54
+B29,Animal farming,Agriculture,rural,2036,0.275856,50.446,0.0
+B30,Public protective services,"Education, health and government",urban,2036,0.275708,19.97,0.0
+B31,Garment trades,Industry,urban,2036,0.262947,53.56,6.28
+B32,Light vehicle driving,Transport,urban,2036,0.2605,59.12,17.32
+B33,Shopkeeping,Trade and hospitality,urban,2036,0.243819,23.17,0.0
+B34,Public protective services,"Education, health and government",rural,2036,0.241477,23.95,9.6
+B35,Animal farming,Agriculture,urban,2036,0.241415,59.69,0.0
+B36,Farm labour,Agriculture,rural,2036,0.230817,63.57,3.9
+B37,Private security,Other services,urban,2036,0.227627,44.15,13.14
+B38,Light vehicle driving,Transport,urban,2036,0.223005,67.48,14.45
+B39,Painting and building cleaning,Construction,rural,2036,0.222173,52.83,0.0
+B40,Subsistence mixed farming,Agriculture,rural,2036,0.213665,62.34,1.54
+B41,Textile machine operation,Industry,urban,2036,0.203782,48.785,9.48
+B42,Truck and bus driving,Transport,urban,2036,0.192208,57.565,0.0
+B43,Vehicle repair,Trade and hospitality,urban,2036,0.176669,30.45,0.0
+B44,Vehicle repair,Trade and hospitality,rural,2036,0.16933,25.75,0.0
+B45,Other retail sales,Trade and hospitality,urban,2036,0.168413,43.91,0.0
+B46,Building finishing,Construction,rural,2036,0.161233,40.82,0.0
+B47,Higher education teaching,"Education, health and government",urban,2036,0.160332,3.12,0.0
+B48,Food service cooking,Trade and hospitality,urban,2036,0.159857,56.18,3.3
+B49,Crop farming,Agriculture,rural,2036,0.159034,70.808,44.279
+B50,Garment trades,Industry,rural,2036,0.157563,52.95,5.36
+B51,Structural building trades,Construction,urban,2036,0.155527,55.675,0.0
+B52,Food service cooking,Trade and hospitality,rural,2036,0.154194,61.32,0.0
+B53,Building finishing,Construction,rural,2036,0.154033,47.33,0.0
+B54,Domestic cleaning and help,Other services,rural,2036,0.152343,60.815,0.0
+B55,Painting and building cleaning,Construction,urban,2036,0.152204,58.5,0.0
+B56,Primary and early education,"Education, health and government",rural,2036,0.147947,7.47,0.0
+B57,Household cooking,Other services,urban,2036,0.147328,59.315,8.26
+B58,Crop farming,Agriculture,urban,2036,0.146217,62.04,1.44
+B59,Vehicle repair,Trade and hospitality,rural,2036,0.145676,23.3,0.0
+B60,Associate nursing and midwifery,"Education, health and government",rural,2036,0.145246,18.01,0.0
+B61,Hair and beauty services,Other services,urban,2036,0.144683,21.535,0.0
+B62,Truck and bus driving,Transport,rural,2036,0.139635,49.785,0.0
+B63,Textile handicrafts,Industry,rural,2036,0.138262,66.92,55.69
+B64,School cooking,"Education, health and government",rural,2036,0.13642,56.86,3.6
+B65,Truck and bus driving,Transport,rural,2036,0.132028,46.025,8.72
+B66,Subsistence mixed farming,Agriculture,rural,2036,0.129581,59.183,1.111
+B67,Wholesale sales,Trade and hospitality,urban,2036,0.129283,32.438,0.0
+B68,Wholesale shopkeeping,Trade and hospitality,urban,2036,0.127275,25.74,0.0
+B69,Household security,Other services,urban,2036,0.126434,39.37,0.0
+B70,Fishing and aquaculture,Agriculture,rural,2036,0.126206,40.01,0.0
+B71,Other retail sales,Trade and hospitality,rural,2036,0.122156,38.95,0.0
+B72,Handicrafts,Industry,urban,2036,0.119232,50.74,9.56
+B73,Household driving,Other services,urban,2036,0.117115,74.45,28.31
+B74,Government office work,"Education, health and government",urban,2036,0.116309,10.562,0.0
+B75,Private security,Other services,rural,2036,0.116232,43.74,0.0
+B76,Vehicle repair,Trade and hospitality,urban,2036,0.115642,27.515,0.0
+B77,Shopkeeping,Trade and hospitality,rural,2036,0.113264,32.21,0.0
+B78,Retail management,Trade and hospitality,urban,2036,0.109387,21.51,0.0
+B79,Street food sales,Trade and hospitality,urban,2036,0.107714,51.09,0.0
+B80,Nursing and midwifery,"Education, health and government",urban,2036,0.106486,13.4,0.0
+B81,Food outlet sales,Trade and hospitality,rural,2036,0.106233,53.81,0.0
+B82,Legal services,Other services,urban,2036,0.103234,2.38,0.0
+B83,Non-food street vending,Trade and hospitality,urban,2036,0.102573,27.74,0.0
+B84,Metalwork and welding,Industry,rural,2036,0.10172,59.47,10.65
+B85,Associate nursing and midwifery,"Education, health and government",urban,2036,0.101439,16.39,0.0
+B86,Food service cooking,Trade and hospitality,rural,2036,0.099358,49.7,0.0
+B87,Building site labour,Construction,urban,2036,0.09914,60.35,0.0
+B88,Food factory labour,Industry,rural,2036,0.096692,71.942,37.413
+B89,Non-food street vending,Trade and hospitality,rural,2036,0.096593,42.235,0.0
+B90,Domestic cleaning and help,Other services,urban,2036,0.096345,61.81,20.93
+B91,Basic metals factory labour,Industry,urban,2036,0.09571,70.36,8.35
+B92,Garment trades,Industry,rural,2036,0.094782,48.853,1.373
+B93,Other retail sales,Trade and hospitality,rural,2036,0.092141,46.27,0.0
+B94,Wholesale handling and storage,Trade and hospitality,rural,2036,0.092005,68.21,0.0
+B95,Painting and building cleaning,Construction,rural,2036,0.091687,42.68,0.0
+B96,Tellers and money collectors,Other services,urban,2036,0.091537,28.4,21.59
+B97,Medical practice,"Education, health and government",urban,2036,0.091025,4.55,0.0
+B98,Municipal refuse work,"Education, health and government",urban,2036,0.090791,55.215,0.0
+B99,Tobacco processing,Industry,urban,2036,0.090012,62.93,4.25
+B100,Textile factory labour,Industry,urban,2036,0.089789,68.87,6.78
+B101,Street food sales,Trade and hospitality,rural,2036,0.089132,52.33,0.0
+B102,Wholesale shopkeeping,Trade and hospitality,rural,2036,0.088673,33.33,0.0
+B103,Government office work,"Education, health and government",rural,2036,0.088205,14.12,0.0
+B104,Garment trades,Industry,urban,2036,0.088109,46.79,5.34
+B105,Hair and beauty services,Other services,urban,2036,0.087822,26.5,0.0
+B106,Wholesale management,Trade and hospitality,urban,2036,0.087544,9.65,0.0
+B107,Community nursing and midwifery,"Education, health and government",rural,2036,0.087086,12.39,0.0
+B108,Handicrafts,Industry,rural,2036,0.086125,57.17,15.92
+B109,Crop farming,Agriculture,rural,2036,0.083966,65.24,4.0
+B110,Structural building trades,Construction,urban,2036,0.083163,44.66,0.0
+S01,Metalworks supervisor,Industry,urban,2036,0.67371,19.44,0.0
+S02,Paramedical practitioner,"Education, health and government",rural,2036,0.67371,25.63,0.0
+S03,Household security,Other services,rural,2036,0.67371,49.57,0.0
+S04,Financial services,Other services,urban,2036,0.67371,0.55,0.0
+S05,Metal door and window trades,Industry,rural,2036,0.67371,45.47,0.0
+S06,Software for data processing,Other services,rural,2036,0.67371,2.13,0.0
+S07,Printing trades,Industry,urban,2036,0.67371,27.05,0.0
+S08,Education office work,"Education, health and government",rural,2036,0.67371,12.12,0.0
+S09,Household painting and cleaning,Other services,urban,2036,0.67371,51.9,12.96
+S10,Coal power plant labour,Industry,rural,2036,0.67371,56.25,0.0
+S11,Custom tailoring,Industry,urban,2036,0.67371,35.04,0.0
+S12,Event waiting and bar work,Trade and hospitality,urban,2036,0.67371,42.87,0.0
+S13,Bamboo or reed basketry,Industry,rural,2036,0.67371,43.62,0.0
+S14,Heavy driving in rice farming,Agriculture,rural,2036,0.67371,56.22,0.0
+S15,Textile office work,Industry,rural,2036,0.67371,18.167,0.0
+S16,Event cooking,Trade and hospitality,rural,2036,0.67371,49.51,0.0
+S17,Cybercafé keyboard services,Other services,rural,2036,0.67371,14.93,0.0
+S18,Government driving,"Education, health and government",urban,2036,0.67371,63.46,21.0
+S19,Construction management,Construction,rural,2036,0.67371,27.36,0.0
+S20,Light freight driving,Transport,urban,2036,0.67371,68.13,6.08
+S21,Rubber and plastics labour,Industry,urban,2036,0.67371,69.91,44.11
+S22,Meat and fish preparation,Trade and hospitality,urban,2036,0.67371,37.04,0.0
+S23,Structural building trades,Construction,urban,2036,0.67371,41.28,2.16
+S24,Public regulatory work,"Education, health and government",urban,2036,0.67371,5.052,0.0
+S25,Communication equipment repair,Other services,urban,2036,0.67371,31.82,0.0
+S26,Plastics machine operation,Industry,urban,2036,0.67371,63.67,9.2
+S27,Secondary school office work,"Education, health and government",rural,2036,0.67371,6.62,0.0
+S28,Wholesale food sales,Trade and hospitality,urban,2036,0.67371,40.55,0.0
+S29,Tobacco and paan wholesale,Trade and hospitality,rural,2036,0.67371,39.14,0.0
+S30,Hair products finance work,Industry,urban,2036,0.67371,2.49,0.0
+S31,Rainwear factory labour,Industry,urban,2036,0.67371,62.18,3.52
+S32,Garment machine operation,Industry,rural,2036,0.67371,40.6,1.38
+S33,Building supply administration,Trade and hospitality,urban,2036,0.67371,7.74,0.0
+S34,Motorcycle sales agency,Trade and hospitality,rural,2036,0.67371,17.9,0.0
+S35,Building project management,Construction,urban,2036,0.67371,20.48,0.0
+S36,Mixed farming in construction,Construction,rural,2036,0.67371,61.68,5.18
+S37,Scrap and waste work,Trade and hospitality,rural,2036,0.67371,43.32,0.0
+S38,Produce handling and storage,Trade and hospitality,urban,2036,0.67371,60.59,0.0
+S39,Recruitment office support,Other services,urban,2036,0.67371,5.06,0.0
+S40,Stone quarry machinery,Industry,urban,2036,0.67371,58.02,0.0
+S41,Farm labour,Agriculture,rural,2036,0.67371,70.89,32.23
+S42,Legislative and senior public office,"Education, health and government",urban,2036,0.67371,1.18,0.51
+S43,Construction woodworking,Construction,rural,2036,0.67371,45.23,15.22
+S44,Cosmetics factory labour,Industry,urban,2036,0.67371,59.14,33.95
+S45,Bookkeeping and accounts,Other services,urban,2036,0.67371,3.31,0.0
+S46,Real estate secretarial services,Other services,urban,2036,0.67371,11.8,0.0
+S47,Jewellery sales,Trade and hospitality,urban,2036,0.67371,27.86,0.0
+S48,Garment trades,Industry,urban,2036,0.67371,52.67,4.96
+S49,Freight collections,Transport,urban,2036,0.67371,19.3,0.0
+S50,Hotel cleaning and laundry,Trade and hospitality,rural,2036,0.67371,56.43,0.0

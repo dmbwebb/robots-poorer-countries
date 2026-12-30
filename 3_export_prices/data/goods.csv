@@ -1,0 +1,19 @@
+id,heading,group,product,order,left_out
+shrimp,0306,Labour-intensive,Frozen shrimp,"20 tonnes of frozen raw warm-water shrimp, peeled and deveined, tail off, 26 to 30 per pound, in 2-pound retail bags","Removed after seeing the prices: food, where the raw shrimp accounts for most of the price"
+meat,0202,Labour-intensive,Frozen buffalo meat,"25 tonnes of frozen boneless lean bovine meat for further processing, buffalo or beef, trimmed to 90% lean, in 20 kg cartons","Removed after seeing the prices: food, where the livestock accounts for most of the price"
+dress,6204,Labour-intensive,Cotton dresses,"5,000 women's sleeveless knee-length woven cotton dresses, fully lined, with a back zip, mixed adult sizes",
+tee,6109,Labour-intensive,Cotton T-shirts,"10,000 plain unisex crew-neck cotton T-shirts, 160 gsm jersey, mixed adult sizes",
+towels,6302,Labour-intensive,Cotton towels,"20,000 plain white cotton terry bath towels, 70 by 140 cm, 500 gsm",
+boots,6403,Labour-intensive,Leather boots,"5,000 pairs of plain men's leather lace-up ankle boots with rubber soles, standard adult sizes",
+bags,4202,Labour-intensive,Canvas handbags,"5,000 unbranded medium canvas handbags, lined with a zip closure and two stitched handles",
+brackets,7326,Labour-intensive,Steel brackets,"20,000 identical galvanised steel wall brackets, 1 kg each, cut, bent, drilled and welded to a common drawing",
+phones,8517,Capital-intensive,Smartphones,"10,000 identical unlocked mid-range Android smartphones, 6.5-inch screen, 128 GB storage, assembled and tested from bought-in components, with US network certification",
+tablets,3004,Capital-intensive,Paracetamol tablets,"1 million standard unbranded immediate-release acetaminophen tablets, 500 mg, in bottles of 100, from an existing supplier approved for US sale",
+cars,8703,Capital-intensive,Small cars,"500 identical new five-door petrol hatchbacks with 1.2-litre engines and manual gearboxes, built to US safety and emissions rules",
+chemical,2933,Capital-intensive,Bulk albendazole,"1 tonne of albendazole powder, US pharmacopoeia grade, synthesised in bulk and packed in 25 kg fibre drums",No US supplier in 3 of 5 rounds
+aluminium,7601,Capital-intensive,Aluminium ingots,"500 tonnes of primary unalloyed aluminium ingots, 99.7% purity, smelted from alumina",
+insecticide,3808,Capital-intensive,Insecticide,"20,000 litres of imidacloprid insecticide, 21% suspension concentrate, formulated and packed in 10-litre containers",
+motorbikes,8711,Capital-intensive,Motorcycles,"1,000 identical new 125 cc single-cylinder petrol commuter motorcycles, built to US safety and emissions rules",No US supplier in 2 of 5 rounds
+tyres,4011,Capital-intensive,Tractor tyres,"2,000 identical bias-ply rear tractor tyres, size 18.4-30, 12-ply rating, tubeless",
+ferroalloy,7202,Capital-intensive,Ferro-alloys,"200 tonnes of standard silicomanganese for steelmaking, 65% manganese and 17% silicon, in 10 to 50 mm lumps, in one-tonne bags",
+gears,8483,Capital-intensive,Gearboxes,"2,000 identical cast-iron worm gear speed reducers, 20 to 1 ratio, 50 mm centre distance, machined, assembled and tested, without motors",

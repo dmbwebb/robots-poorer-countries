@@ -1,0 +1,27 @@
+topic,quantity,calculated,essay
+Robot cost,"Total cost over three years, $",39000.0,39000
+Robot cost,Working hours,21024.0,21024
+Robot cost,"Cost per working hour, $",1.855,1.86
+Wages,"Bangladesh, $ an hour",0.6059,0.61
+Wages,"Vietnam, $ an hour",1.7143,1.71
+Wages,"China, private urban manufacturing, $ an hour",3.6792,3.7
+Wages,Robot cost as a multiple of the Chinese wage,0.5042,0.5
+Wages,Robot cost as a multiple of the Bangladeshi wage,3.0616,3
+Learning curve,Doublings of cumulative production,4.1063,4.11
+Learning curve,Cumulative production must rise by a factor of,17.2232,17.2
+Learning curve,Robots made in the latest year,33745,33745
+Learning curve,More robots needed,633030.3867,633000
+Learning curve,"Annual growth needed over ten years, %",11.1854,11.2
+Learning curve,"Annual growth needed over five years, %",47.8911,48
+Robots needed,"Workers outside China, billions",2.1237,2.1
+Robots needed,"Robots for 5% of the work, at five workers each, millions",21.237,21
+Industrial robots,"World stock, millions",5.0791,5.1
+Industrial robots,Nine listed middle-income countries,287142,287142
+Industrial robots,"Nine listed countries, % of the world",5.6534,5.7
+Industrial robots,Other and unknown,268778,268778
+Industrial robots,"Upper bound, % of the world",10.9453,11
+Industrial robots,% of other and unknown needed to reach 10%,82.1369,82
+Jobs,"White-collar, low- and middle-income countries, %",17.1791,17
+Jobs,"White-collar, the same without China, %",16.9974,17
+Jobs,"White-collar, United States, %",60.7447,61
+Jobs,"Agriculture, low-income countries, %",57.9305,58

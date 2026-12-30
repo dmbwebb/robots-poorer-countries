@@ -1,0 +1,10 @@
+model,date,seconds,in_pi_trend_line,maker
+π0,2024-10-31,7,TRUE,Physical Intelligence
+π0.5,2025-04-22,8,TRUE,Physical Intelligence
+π0.6,2025-10-14,24,TRUE,Physical Intelligence
+π0.7,2026-04-12,39,TRUE,Physical Intelligence
+π1-dev1,2026-07-29,71,FALSE,Physical Intelligence
+π1-dev2,2026-10-30,130,FALSE,Physical Intelligence
+Fable 5.2,2026-11-09,20,FALSE,Anthropic
+GPT-6.2 Astra,2026-11-17,32,FALSE,OpenAI
+π1,2026-12-10,413,TRUE,Physical Intelligence

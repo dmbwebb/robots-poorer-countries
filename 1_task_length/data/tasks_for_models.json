@@ -1,0 +1,506 @@
+[
+ {
+  "id": "cinnamon",
+  "set": "paper",
+  "room": "a home kitchen",
+  "summary": "Stand the cinnamon bottle up",
+  "instruction": "Put the cinnamon upright inside the open cabinet",
+  "steps": 3
+ },
+ {
+  "id": "towel",
+  "set": "paper",
+  "room": "a home kitchen",
+  "summary": "Tidy a towel on the counter",
+  "instruction": "Fold the small square checkered towel on the counter in half",
+  "steps": 2
+ },
+ {
+  "id": "kitchen-tools",
+  "set": "paper",
+  "room": "a home kitchen",
+  "summary": "Sort the kitchen tools",
+  "instruction": "Move the small tongs and the ice cream scoop out of the top drawer just left of the range into the black utensil holder, put the black can opener and the lemon squeezer into the…",
+  "steps": 13
+ },
+ {
+  "id": "dish-rack-full",
+  "set": "paper",
+  "room": "a home kitchen",
+  "summary": "Unload the dry dishes from the dish rack",
+  "instruction": "Put the yellow and sky blue small plates, the clear and purple diamond tumblers, the red and teal small ribbed bowls and the pink and tan baby food bowls in the upper cabinet directly above the dishwasher and close it, the dinner…",
+  "steps": 71
+ },
+ {
+  "id": "toothpaste",
+  "set": "paper",
+  "room": "a home bathroom counter",
+  "summary": "Put the toothpaste away",
+  "instruction": "Move the toothpaste from the counter to the organizer's top tier",
+  "steps": 2
+ },
+ {
+  "id": "floss-toothpaste",
+  "set": "paper",
+  "room": "a home bathroom counter",
+  "summary": "Put the floss picks and toothpaste away",
+  "instruction": "Put the Small clear container with floss picks on the open top tier of the organizer set and the Colgate toothpaste into its open bottom drawer, then close that drawer",
+  "steps": 5
+ },
+ {
+  "id": "makeup-bag",
+  "set": "paper",
+  "room": "a home bathroom counter",
+  "summary": "Pack the makeup bag for an overnight trip",
+  "instruction": "Put the Sky High mascara, the Vaseline rosy lips lip balm and the Full blush makeup brush from the White toothbrush holder into the open Red velvet makeup bag and zip it…",
+  "steps": 14
+ },
+ {
+  "id": "makeup-away",
+  "set": "paper",
+  "room": "a home bathroom counter",
+  "summary": "Put the makeup away after getting ready",
+  "instruction": "Pack the Neutrogena sunscreen, the Neutrogena hydro boost water cream container and the Small clear container with Neutrogena makeup toilet pads into the open Red velvet makeup bag, put the Defined crease…",
+  "steps": 26
+ },
+ {
+  "id": "slide-box",
+  "set": "paper",
+  "room": "a warehouse packing station",
+  "summary": "Set up an empty shipping box at the packing corner",
+  "instruction": "Slide the large box along the table to the front-left corner of the table",
+  "steps": 1
+ },
+ {
+  "id": "box-flaps",
+  "set": "paper",
+  "room": "a warehouse packing station",
+  "summary": "Prep a box for packing",
+  "instruction": "Open all four flaps of the large box",
+  "steps": 8
+ },
+ {
+  "id": "red-tape-order",
+  "set": "paper",
+  "room": "a warehouse packing station",
+  "summary": "Pack a red tape order and set the yellow caution tape aside",
+  "instruction": "Move the roll of yellow caution tape to the front-right corner of the table, put the roll of red tape into the open shallow box on the left, then close the…",
+  "steps": 8
+ },
+ {
+  "id": "packing-table",
+  "set": "paper",
+  "room": "a warehouse packing station",
+  "summary": "Tidy the packing table at the end of the shift",
+  "instruction": "Put the red and blue tape rolls flat side by side in the shallow box at the back right with the foam pouch laid flat on top and close it by folding its top flaps down, move the red tape dispenser, the Green Saran…",
+  "steps": 22
+ },
+ {
+  "id": "clip-box",
+  "set": "paper",
+  "room": "a home office desk",
+  "summary": "Close up the desk supplies",
+  "instruction": "Close the paper clip box",
+  "steps": 2
+ },
+ {
+  "id": "sanitizer",
+  "set": "paper",
+  "room": "a home office desk",
+  "summary": "Fix a tipped-over bottle",
+  "instruction": "Stand the hand sanitizer back up",
+  "steps": 3
+ },
+ {
+  "id": "work-trip",
+  "set": "paper",
+  "room": "a home office desk",
+  "summary": "Unpack after a work trip",
+  "instruction": "Take the white charging block out of the pink zipper pouch to the back right of the table, close the solid black composition notebook, move the empty small square sticky note…",
+  "steps": 12
+ },
+ {
+  "id": "meeting-notes",
+  "set": "paper",
+  "room": "a home office desk",
+  "summary": "File the meeting notes and reset the desk around them",
+  "instruction": "File the white notepad inside the open red folder and the green notepad inside the open pastel green folder and close both over them, close the black and white and stellar notebooks and move the…",
+  "steps": 102
+ },
+ {
+  "id": "green-notebook",
+  "set": "paper",
+  "room": "an elementary school classroom",
+  "summary": "Tidy the student desk next to the TV after class",
+  "instruction": "Close the green spiral notebook on the desk",
+  "steps": 2
+ },
+ {
+  "id": "sweater",
+  "set": "paper",
+  "room": "an elementary school classroom",
+  "summary": "Hang up a sweater",
+  "instruction": "Hang the beige sweater on the coat rack",
+  "steps": 2
+ },
+ {
+  "id": "teacher-desk",
+  "set": "paper",
+  "room": "an elementary school classroom",
+  "summary": "Close up the teacher desk at the end of the school day",
+  "instruction": "Take the solid black whiteboard eraser off the green spiral notebook and put it into the clear storage bin, close the notebook, move the Math Art book to…",
+  "steps": 12
+ },
+ {
+  "id": "whiteboard",
+  "set": "paper",
+  "room": "an elementary school classroom",
+  "summary": "Wipe the wall whiteboard and put the board and geometry supplies away",
+  "instruction": "Wipe the three marker lines off the lower part of the wall whiteboard with the small whiteboard eraser from the teacher desk; put the eraser, the dry…",
+  "steps": 37
+ },
+ {
+  "id": "cake-display",
+  "set": "paper",
+  "room": "a café",
+  "summary": "Set the cake display back up for the pastry counter",
+  "instruction": "Stand the wooden cake display stand upright on its base on the front service counter",
+  "steps": 3
+ },
+ {
+  "id": "front-counter",
+  "set": "paper",
+  "room": "a café",
+  "summary": "Reset the front counter after the morning rush",
+  "instruction": "Slide the empty black bussing bin to the left end of the front service counter and put the brown paper coffee cup, the clear plastic cup and the cream plastic…",
+  "steps": 11
+ },
+ {
+  "id": "back-counter-closing",
+  "set": "paper",
+  "room": "a café",
+  "summary": "Clean up the back counter at closing",
+  "instruction": "Put the white small plastic coffee cup, the metal tongs and the Clorox scrub brush in the back-of-house sink, then slide the empty Libman cleaning bucket along the counter into…",
+  "steps": 22
+ },
+ {
+  "id": "back-counter-night",
+  "set": "paper",
+  "room": "a café",
+  "summary": "Clear the back counter for the night",
+  "instruction": "Put the clear plastic cup in the back-of-house sink, move the Nescafé Gold Espresso jar and the vanilla coffee creamer box from the top of the white cabinet to the bottom open wall shelf, then stand the Clorox all-purpose…",
+  "steps": 12
+ },
+ {
+  "id": "pepper-shaker",
+  "set": "paper",
+  "room": "a restaurant dining table",
+  "summary": "Reset the table condiments",
+  "instruction": "Stand the pepper shaker back up in front of the standing menu",
+  "steps": 3
+ },
+ {
+  "id": "dinner-for-two",
+  "set": "paper",
+  "room": "a restaurant dining table",
+  "summary": "Bus the table after a dinner for two",
+  "instruction": "Put the crumpled green napkin and the crumpled white and gold napkin into the large woven basket, stack the used small white plate on the used large plate and lay the dinner fork and the…",
+  "steps": 12
+ },
+ {
+  "id": "happy-hour",
+  "set": "paper",
+  "room": "a restaurant dining table",
+  "summary": "Clear the drinks round after happy hour",
+  "instruction": "Move the used silver tongs off the small white plate and then the plate and the empty large wine glass into the bussing bin, set the standing menu from the…",
+  "steps": 14
+ },
+ {
+  "id": "party-of-two",
+  "set": "paper",
+  "room": "a restaurant dining table",
+  "summary": "Serve a party of two drinks and snacks and then dinner",
+  "instruction": "Bus the table once they leave, by dropping the cherry stick from the placemat in the garbage can and lay the reserved sign from it flat on the cart's top shelf, stand the small clear wine glass from the…",
+  "steps": 103
+ },
+ {
+  "id": "pegboard",
+  "set": "paper",
+  "room": "a garage workbench",
+  "summary": "Restock the pegboard",
+  "instruction": "Hang the yellow painter's tape roll on the empty leftmost peg in the lowest row of the pegboard",
+  "steps": 2
+ },
+ {
+  "id": "bench-tidy",
+  "set": "paper",
+  "room": "a garage workbench",
+  "summary": "Tidy the bench at the end of the day",
+  "instruction": "Put the teal crosshead screwdriver and the mini hacksaw in the gray tray, then close the open top-left drawer of the white drawer organizer",
+  "steps": 5
+ },
+ {
+  "id": "drilling-tools",
+  "set": "paper",
+  "room": "a garage workbench",
+  "summary": "Put the tools away after a drilling job",
+  "instruction": "Move the green-grip adjustable wrench to the back right of the table, close the lid of the green drill bit case, take the yellow tape measure out of the gray tray to the back left…",
+  "steps": 12
+ },
+ {
+  "id": "drilling-packup",
+  "set": "paper",
+  "room": "a garage workbench",
+  "summary": "Pack up after a drilling job",
+  "instruction": "Move the silver duct tape to the back left of the table, close the lid of the green drill bit case, take the Ryobi drill charger out of the gray tray to just right of the duct tape, stack the white masking tape roll flat on top of the…",
+  "steps": 12
+ },
+ {
+  "id": "organizer-drawer",
+  "set": "paper",
+  "room": "a home bathroom counter",
+  "summary": "Tidy the bathroom organizer",
+  "instruction": "Close the organizer's bottom drawer",
+  "steps": 1
+ },
+ {
+  "id": "push-pins",
+  "set": "paper",
+  "room": "a home office desk",
+  "summary": "Pack the push pins for a bulletin board job",
+  "instruction": "Put the box of push pins in the open pink extra large zipper pouch",
+  "steps": 2
+ },
+ {
+  "id": "mixing-bowl",
+  "set": "paper",
+  "room": "a home kitchen",
+  "summary": "Unload the dish rack",
+  "instruction": "Move the Priority Chef small mixing bowl from the dish rack to the open upper cabinet directly above the sink, then close the cabinet door",
+  "steps": 3
+ },
+ {
+  "id": "student-desk",
+  "set": "paper",
+  "room": "an elementary school classroom",
+  "summary": "Clean up the student desk next to the TV after math class",
+  "instruction": "Take the calculator out of the clear storage bin and put it into the black mesh tray on the right end of the desk, slide the emptied bin along the desk to the middle of the back edge, put the green pencil…",
+  "steps": 10
+ },
+ {
+  "id": "battery-packing",
+  "set": "website",
+  "room": "",
+  "summary": "",
+  "instruction": "Put the batteries in the open pouch",
+  "steps": null
+ },
+ {
+  "id": "drill-case-closing",
+  "set": "website",
+  "room": "",
+  "summary": "",
+  "instruction": "Close the lid of the drill bit case",
+  "steps": null
+ },
+ {
+  "id": "napkin-fold",
+  "set": "website",
+  "room": "",
+  "summary": "",
+  "instruction": "Fold the green napkin in half where it lies",
+  "steps": null
+ },
+ {
+  "id": "paint-cleanup",
+  "set": "website",
+  "room": "",
+  "summary": "",
+  "instruction": "Clean up after a painting job by putting the black-handled paint brush and the wooden-handled paint brush in the gray tray, then stacking the yellow painter's tape roll flat on top of the white masking tape roll",
+  "steps": null
+ },
+ {
+  "id": "makeup-bag-unzip",
+  "set": "website",
+  "room": "",
+  "summary": "",
+  "instruction": "Unzip the makeup bag all the way",
+  "steps": null
+ },
+ {
+  "id": "tape-order-packing",
+  "set": "website",
+  "room": "",
+  "summary": "",
+  "instruction": "Pack a tape order into two boxes by putting the roll of red tape and the roll of lime green tape into the open large box on the left, then putting the roll of blue tape into the open tall box on the right",
+  "steps": null
+ },
+ {
+  "id": "counter-bussing",
+  "set": "website",
+  "room": "",
+  "summary": "",
+  "instruction": "Bus the used cups off the front counter after the morning rush by putting the white small plastic coffee cup, the small white plastic espresso shot cup and the clear plastic cup into the black bussing bin",
+  "steps": null
+ },
+ {
+  "id": "plate-stacking",
+  "set": "website",
+  "room": "",
+  "summary": "",
+  "instruction": "Put the sky blue plate on the pink plate, not the light pink one",
+  "steps": null
+ },
+ {
+  "id": "dish-putaway",
+  "set": "website",
+  "room": "",
+  "summary": "",
+  "instruction": "Set the used mixing dishes in the sink to soak and put the Dawn dish soap (not the small one) away by moving the large Priority Chef steel mixing bowl and the red tumbler from the countertop to the undermount sink, then moving that Dawn dish soap from the countertop to the open upper cabinet directly above the sink and closing the cabinet door",
+  "steps": null
+ },
+ {
+  "id": "desk-supply-putaway",
+  "set": "website",
+  "room": "",
+  "summary": "",
+  "instruction": "Put away the stapling supplies on the teacher desk by putting the staple remover and the box of staple refills into the clear storage bin, then pushing the pulled-out office chair fully under the desk",
+  "steps": null
+ },
+ {
+  "id": "card-case-pickup",
+  "set": "website",
+  "room": "",
+  "summary": "",
+  "instruction": "Pick up the card case",
+  "steps": null
+ },
+ {
+  "id": "tape-roll-pickup",
+  "set": "website",
+  "room": "",
+  "summary": "",
+  "instruction": "Pick up the pink tape roll",
+  "steps": null
+ },
+ {
+  "id": "granola-bar-in-bowl",
+  "set": "website",
+  "room": "",
+  "summary": "",
+  "instruction": "Put the granola bar in the gold bowl",
+  "steps": null
+ },
+ {
+  "id": "essential-oil-pickup",
+  "set": "website",
+  "room": "",
+  "summary": "",
+  "instruction": "Pick up the essential oil bottle",
+  "steps": null
+ },
+ {
+  "id": "folder-closing",
+  "set": "website",
+  "room": "",
+  "summary": "",
+  "instruction": "Close the red folder",
+  "steps": null
+ },
+ {
+  "id": "notebook-stacking",
+  "set": "website",
+  "room": "",
+  "summary": "",
+  "instruction": "Put the blue notebook on top of the black spiral notebook",
+  "steps": null
+ },
+ {
+  "id": "cleaning-bucket-packing",
+  "set": "website",
+  "room": "",
+  "summary": "",
+  "instruction": "Pack the cleaning bucket for the end-of-day clean by putting the Clorox all-purpose cleaner, the Febreze spray and the Clorox scrub brush into the Libman cleaning bucket",
+  "steps": null
+ },
+ {
+  "id": "snack-trash-cleanup",
+  "set": "website",
+  "room": "",
+  "summary": "",
+  "instruction": "Throw away the snack trash on the right side of the table by moving the opened, empty bag of freeze-dried strawberries to the garbage can",
+  "steps": null
+ },
+ {
+  "id": "file-putaway",
+  "set": "website",
+  "room": "",
+  "summary": "",
+  "instruction": "Put the file away at the end of the shift by putting the flat file in the gray tray",
+  "steps": null
+ },
+ {
+  "id": "croissant-plating",
+  "set": "website",
+  "room": "",
+  "summary": "",
+  "instruction": "Put the chocolate croissant on the plate",
+  "steps": null
+ },
+ {
+  "id": "tongs-bussing",
+  "set": "website",
+  "room": "",
+  "summary": "",
+  "instruction": "Put the tongs in the bussing bin on the cart",
+  "steps": null
+ },
+ {
+  "id": "to-go-box-packing",
+  "set": "website",
+  "room": "",
+  "summary": "",
+  "instruction": "Put the fork in the open to-go box",
+  "steps": null
+ },
+ {
+  "id": "gello-hat",
+  "set": "gello",
+  "room": "a large table with a few objects laid out on it",
+  "summary": "",
+  "instruction": "Pick up the baseball cap from the table and hang it on the small rack that stands on the table",
+  "steps": null
+ },
+ {
+  "id": "gello-mask",
+  "set": "gello",
+  "room": "a large table with a few objects laid out on it",
+  "summary": "",
+  "instruction": "Open the small soft case on the table and take out the sleeping mask inside",
+  "steps": null
+ },
+ {
+  "id": "gello-banana",
+  "set": "gello",
+  "room": "a large table with a few objects laid out on it",
+  "summary": "",
+  "instruction": "Pick up the banana at one end of the table, pass it from one hand to the other, and put it down on the small kitchen counter at the other end of the table",
+  "steps": null
+ },
+ {
+  "id": "gello-towel",
+  "set": "gello",
+  "room": "a large table with a few objects laid out on it",
+  "summary": "",
+  "instruction": "Fold the small towel lying flat on the table",
+  "steps": null
+ },
+ {
+  "id": "gello-usb",
+  "set": "gello",
+  "room": "a large table with a few objects laid out on it",
+  "summary": "",
+  "instruction": "Pick up the two loose cable ends lying on the table and plug the USB connector of one into the other",
+  "steps": null
+ }
+]

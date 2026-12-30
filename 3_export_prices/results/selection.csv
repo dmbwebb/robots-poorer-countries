@@ -1,0 +1,53 @@
+rank,heading,largest_line,label,exports_usd_bn,share_of_exports_pct,us_imports_usd_bn,nic,industry,capital_per_person_rs,pay_share_pct,group,status
+1,2710,271019,Refined petroleum,55.7,12.49,3.4,1920,Manufacture of Refined Petroleum Products,39993999,21.7,Capital-intensive,Excluded in advance: much of the value is imported crude
+2,8517,851713,Smartphones,33.7,7.57,25.0,2630,Manufacture of Communication Equipment,2439446,33.6,Capital-intensive,Selected
+3,3004,300490,Medicines,22.6,5.08,14.8,2100,"Manufacture of Pharmaceuticals, Medicinal Chemical and Botanical Products",2245069,31.8,Capital-intensive,Selected
+4,7113,711319,Gold jewellery,13.7,3.07,2.2,3211,Manufacture of Jewellery and Related Articles,555067,38.1,Measures disagree,Measures disagree
+5,7102,710239,Cut diamonds,12.9,2.89,3.5,3211,Manufacture of Jewellery and Related Articles,555067,38.1,Measures disagree,Excluded in advance: much of the value is imported rough stones
+6,1006,100630,Milled rice,12.1,2.7,0.4,1061,Manufacture of Grain Mill Products,1283254,27.5,Measures disagree,Measures disagree
+7,8703,870322,Cars,8.6,1.92,0.0,2910,Manufacture of Motor Vehicles,4585373,24.2,Capital-intensive,Selected
+8,8708,870899,Car parts,7.6,1.7,1.9,2930,Manufacture of Parts and Accessories for Motor Vehicles,1411588,39.2,Measures disagree,Measures disagree
+9,8411,841112,Jet engines,5.7,1.28,0.3,3030,Manufacture of Air and Spacecraft and Related Machinery,2011710,68.1,Measures disagree,Measures disagree
+10,0306,030617,Shrimp,5.1,1.15,2.0,1020,"Processing and Preserving of Fish, Crustaceans and Molluscs",880000,53.4,Labour-intensive,"Removed after seeing the prices: food, where the raw shrimp accounts for most of the price"
+11,0202,020230,Buffalo meat,4.4,0.98,0.0,1010,Processing and Preserving of Meat,919931,50.5,Labour-intensive,"Removed after seeing the prices: food, where the livestock accounts for most of the price"
+12,2933,293399,Heterocyclic chemicals,4.3,0.96,0.8,2011,Manufacture of Basic Chemicals,5305911,31.0,Capital-intensive,No US supplier in 3 of 5 rounds
+13,7601,760110,Aluminium,4.2,0.94,0.4,2420,Manufacture of Basic Precious and Other Non-ferrous Metals,6915814,14.7,Capital-intensive,Selected
+14,3808,380891,Insecticides,4.1,0.92,0.2,2021,Manufacture of Pesticides and Other Agrochemical Products,2756617,26.4,Capital-intensive,Selected
+15,8711,871120,Motorcycles,3.7,0.84,0.0,3091,Manufacture of Motorcycles,1403431,25.4,Capital-intensive,No US supplier in 2 of 5 rounds
+16,5205,520523,Cotton yarn,3.2,0.72,0.0,1311,Preparation and Spinning of Textile Fibres,1413476,48.0,Measures disagree,Measures disagree
+17,6204,620442,Women's woven clothing,3.2,0.71,1.1,1410,"Manufacture of Wearing Apparel, Except Fur Apparel",335978,60.6,Labour-intensive,Selected
+18,8504,850440,Power converters,3.1,0.7,1.3,2710,"Manufacture of Electric Motors, Generators, Transformers and Electricity Distribution and Control Apparatus",1090172,39.0,Measures disagree,Measures disagree
+19,4011,401170,Tyres,3.1,0.69,0.6,2211,Manufacture of Rubber Tyres and Tubes; Retreading and Rebuilding of Rubber Tyres,4837159,32.7,Capital-intensive,Selected
+20,8481,848180,Valves,2.8,0.62,0.8,2813,"Manufacture of Other Pumps, Compressors, Taps and Valves",1299343,38.9,Measures disagree,Measures disagree
+21,8544,854449,Insulated cable,2.8,0.62,0.8,2732,Manufacture of Other Electronic and Electric Wires and Cables,1093001,28.8,Measures disagree,Measures disagree
+22,7202,720230,Ferro-alloys,2.7,0.61,0.3,2410,Manufacture of Basic Iron and Steel,6886218,28.3,Capital-intensive,Selected
+23,6109,610910,T-shirts,2.4,0.55,0.5,1430,Manufacture of Knitted and Crocheted Apparel,361723,59.5,Labour-intensive,Selected
+24,8483,848340,Gears,2.3,0.51,1.3,2814,"Manufacture of Bearings, Gears, Gearing and Driving Elements",2172355,32.1,Capital-intensive,Selected
+25,3204,320417,Dyes and pigments,2.3,0.51,0.3,2011,Manufacture of Basic Chemicals,5305911,31.0,Capital-intensive,Same industry as a larger export
+26,3002,300241,Vaccines,2.2,0.5,0.1,2100,"Manufacture of Pharmaceuticals, Medicinal Chemical and Botanical Products",2245069,31.8,Capital-intensive,Same industry as a larger export
+27,6907,690721,Ceramic tiles,2.2,0.49,0.1,2392,Manufacture of Clay Building Materials,290692,57.6,Labour-intensive,Excluded in advance: the survey class also contains brick kilns
+28,1701,170199,Sugar,2.1,0.48,0.0,1072,Manufacture of Sugar,4053933,43.4,Measures disagree,Measures disagree
+29,6302,630260,Household linen,2.1,0.47,2.1,1392,"Manufacture of Made-up Textile Articles, Except Apparel",819695,47.7,Labour-intensive,Selected
+30,2601,260111,Iron ore,1.8,0.41,0.0,,,,,,Not factory-made: mined
+31,7308,730890,Steel structures,1.8,0.41,0.5,2511,Manufacture of Structural Metal Products,1386817,42.2,Measures disagree,Measures disagree
+32,6304,630419,Furnishing textiles,1.8,0.4,0.2,1392,"Manufacture of Made-up Textile Articles, Except Apparel",819695,47.7,Labour-intensive,Same industry as a larger export
+33,8409,840999,Engine parts,1.8,0.4,0.4,2930,Manufacture of Parts and Accessories for Motor Vehicles,1411588,39.2,Measures disagree,Measures disagree
+34,6403,640391,Leather footwear,1.7,0.39,0.4,1520,Manufacture of Footwear,417896,69.8,Labour-intensive,Selected
+35,2818,281820,Alumina,1.7,0.39,0.0,2420,Manufacture of Basic Precious and Other Non-ferrous Metals,6915814,14.7,Capital-intensive,Same industry as a larger export
+36,8429,842952,Excavators,1.7,0.38,0.1,2824,"Manufacture of Machinery for Mining, Quarrying and Construction",1651000,40.0,Measures disagree,Measures disagree
+37,8901,890120,Tankers,1.7,0.37,0.0,3011,Building of Ships and Floating Structures,2542906,34.8,Capital-intensive,"Next in line, not needed"
+38,4202,420222,Bags,1.6,0.36,0.5,1512,"Manufacture of Luggage, Handbags and the Like, Saddlery and Harness",312897,86.6,Labour-intensive,Selected
+39,8413,841391,Pump parts,1.6,0.36,0.5,2813,"Manufacture of Other Pumps, Compressors, Taps and Valves",1299343,38.9,Measures disagree,Measures disagree
+40,8538,853890,Switchgear parts,1.6,0.36,0.3,2710,"Manufacture of Electric Motors, Generators, Transformers and Electricity Distribution and Control Apparatus",1090172,39.0,Measures disagree,Measures disagree
+41,8704,870410,Dump trucks,1.6,0.35,0.0,2824,"Manufacture of Machinery for Mining, Quarrying and Construction",1651000,40.0,Measures disagree,Measures disagree
+42,9018,901839,Medical devices,1.5,0.34,0.3,3250,Manufacture of Medical and Dental Instruments and Supplies,1302917,36.1,Measures disagree,Measures disagree
+43,8431,843149,Construction machinery parts,1.5,0.33,0.5,2824,"Manufacture of Machinery for Mining, Quarrying and Construction",1651000,40.0,Measures disagree,Measures disagree
+44,8414,841490,Compressor parts,1.5,0.33,0.4,2813,"Manufacture of Other Pumps, Compressors, Taps and Valves",1299343,38.9,Measures disagree,Measures disagree
+45,8536,853690,Electrical connectors,1.5,0.33,0.4,2710,"Manufacture of Electric Motors, Generators, Transformers and Electricity Distribution and Control Apparatus",1090172,39.0,Measures disagree,Measures disagree
+46,8807,880730,Aircraft parts,1.4,0.32,0.3,3030,Manufacture of Air and Spacecraft and Related Machinery,2011710,68.1,Measures disagree,Measures disagree
+47,8408,840890,Diesel engines,1.4,0.32,0.1,2811,"Manufacture of Engines and Turbines, Except Aircraft, Vehicle and Cycle Engines",1597906,40.4,Measures disagree,Measures disagree
+48,8541,854143,Solar panels,1.4,0.32,0.9,2610,Manufacture of Electronic Components and Boards,2079313,31.1,Capital-intensive,"Next in line, not needed"
+49,0904,090421,Dried chillies,1.4,0.32,0.2,,,,,,Not factory-made: farmed
+50,2401,240120,Stripped tobacco,1.4,0.32,0.0,1200,Manufacture of Tobacco Products,163020,18.8,Measures disagree,Measures disagree
+51,8503,850300,Motor and generator parts,1.4,0.32,0.2,2710,"Manufacture of Electric Motors, Generators, Transformers and Electricity Distribution and Control Apparatus",1090172,39.0,Measures disagree,Measures disagree
+52,7326,732690,Steel articles,1.4,0.32,0.3,2599,Manufacture of Other Fabricated Metal Products N.e.c.,933365,43.1,Labour-intensive,Selected

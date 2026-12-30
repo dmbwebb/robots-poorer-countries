@@ -1,0 +1,221 @@
+{
+  "horizon_teleop_seconds": 413,
+  "main": {
+    "n": 58,
+    "slope": 0.78304,
+    "slope_lo": 0.68521,
+    "slope_hi": 0.88088,
+    "at": 59.03631,
+    "lo": 46.22567,
+    "hi": 75.39721
+  },
+  "scenarios": [
+    {
+      "scenario": "main",
+      "n": 58,
+      "slope": 0.78304,
+      "slope_lo": 0.68521,
+      "slope_hi": 0.88088,
+      "at": 59.03631,
+      "lo": 46.22567,
+      "hi": 75.39721
+    },
+    {
+      "scenario": "opus",
+      "n": 58,
+      "slope": 0.79958,
+      "slope_lo": 0.70158,
+      "slope_hi": 0.89758,
+      "at": 68.2191,
+      "lo": 53.39381,
+      "hi": 87.16076
+    },
+    {
+      "scenario": "gpt",
+      "n": 58,
+      "slope": 0.76651,
+      "slope_lo": 0.66491,
+      "slope_hi": 0.8681,
+      "at": 51.0896,
+      "lo": 39.62924,
+      "hi": 65.86418
+    },
+    {
+      "scenario": "paper_steps",
+      "n": 36,
+      "slope": 0.79796,
+      "slope_lo": 0.67554,
+      "slope_hi": 0.92038,
+      "at": 60.75,
+      "lo": 46.46641,
+      "hi": 79.4243
+    },
+    {
+      "scenario": "paper_nosteps",
+      "n": 36,
+      "slope": 0.64957,
+      "slope_lo": 0.52382,
+      "slope_hi": 0.77533,
+      "at": 42.60402,
+      "lo": 32.34969,
+      "hi": 56.1088
+    },
+    {
+      "scenario": "full_only_fit",
+      "n": 39,
+      "slope": 0.60819,
+      "slope_lo": 0.34386,
+      "slope_hi": 0.87251,
+      "at": 32.60391,
+      "lo": 15.10419,
+      "hi": 70.3788
+    },
+    {
+      "scenario": "full_constant",
+      "n": 39,
+      "slope": 1,
+      "at": 100.15106
+    },
+    {
+      "scenario": "gello_scaled",
+      "n": 58,
+      "slope": 0.78304,
+      "at": 37.36724
+    }
+  ],
+  "bands": [
+    {
+      "band": "Under 30 s",
+      "n": 26,
+      "cut_off": 0,
+      "lowest": 1.23142,
+      "highest": 8.00555,
+      "ratio": 3.4633
+    },
+    {
+      "band": "30 s to 1 min",
+      "n": 11,
+      "cut_off": 1,
+      "lowest": 2.20138,
+      "highest": 8.94893,
+      "ratio": 5.15634
+    },
+    {
+      "band": "1 to 3 min",
+      "n": 12,
+      "cut_off": 9,
+      "lowest": 0.92715,
+      "highest": 9.2582,
+      "ratio": 3.89691
+    },
+    {
+      "band": "Over 3 min",
+      "n": 9,
+      "cut_off": 9,
+      "lowest": 4.54931,
+      "highest": 17.32051,
+      "ratio": 8.57341
+    }
+  ],
+  "per_step": [
+    {
+      "over3": false,
+      "n": 27,
+      "hand": 2.15185,
+      "teleop": 8.62765
+    },
+    {
+      "over3": true,
+      "n": 9,
+      "hand": 2.26083,
+      "teleop": 19.38306
+    }
+  ],
+  "ratio_all": 4.40511,
+  "ratio_full": 4.12377,
+  "n_full": 39,
+  "max_full": 84.7,
+  "slower_than_teleop": "back-counter-closing",
+  "model_gap": 1.24437,
+  "median_repeat_gap": 1.06559,
+  "gello": [
+    {
+      "id": "gello-hat",
+      "hand_seconds": 3.3,
+      "est_main": 4.11953,
+      "opus_main": 4,
+      "gpt_main": 4.24264,
+      "teleop_seconds": 21.4,
+      "ratio": 5.19476
+    },
+    {
+      "id": "gello-towel",
+      "hand_seconds": 3.5,
+      "est_main": 5.91608,
+      "opus_main": 7,
+      "gpt_main": 5,
+      "teleop_seconds": 24.6,
+      "ratio": 4.15816
+    },
+    {
+      "id": "gello-banana",
+      "hand_seconds": 4,
+      "est_main": 6.12127,
+      "opus_main": 6,
+      "gpt_main": 6.245,
+      "teleop_seconds": 27.8,
+      "ratio": 4.54154
+    },
+    {
+      "id": "gello-mask",
+      "hand_seconds": 3.6,
+      "est_main": 6.12127,
+      "opus_main": 6.245,
+      "gpt_main": 6,
+      "teleop_seconds": 33.5,
+      "ratio": 5.47272
+    },
+    {
+      "id": "gello-usb",
+      "hand_seconds": 3.3,
+      "est_main": 5.91608,
+      "opus_main": 7,
+      "gpt_main": 5,
+      "teleop_seconds": 41.3,
+      "ratio": 6.98097
+    }
+  ],
+  "gello_bias": 1.5799,
+  "gello_true_ratio": 8.19193,
+  "doubling_months_teleop": 4.34152,
+  "doubling_months_hand": 5.54442,
+  "trend": [
+    {
+      "model": "π0",
+      "seconds": 7,
+      "hand": 2.42363
+    },
+    {
+      "model": "π0.5",
+      "seconds": 8,
+      "hand": 2.69077
+    },
+    {
+      "model": "π0.6",
+      "seconds": 24,
+      "hand": 6.36037
+    },
+    {
+      "model": "π0.7",
+      "seconds": 39,
+      "hand": 9.30229
+    },
+    {
+      "model": "π1",
+      "seconds": 413,
+      "hand": 59.03631
+    }
+  ],
+  "in_range_at_horizon": 40.33041,
+  "in_range_at_horizon_hi": 87.93314
+}

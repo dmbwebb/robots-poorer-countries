@@ -1,0 +1,6 @@
+# UN Comtrade's terms may not allow its raw data to be republished
+3_export_prices/data/raw/
+__pycache__/
+.DS_Store
+.Rhistory
+Rplots.pdf

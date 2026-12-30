@@ -1,0 +1,130 @@
+nic,industry,capital_per_person_rs,pay_share,group
+1200,Manufacture of Tobacco Products,163020,0.1877,Measures disagree
+3212,Manufacture of Imitation Jewellery and Related Articles,227383,0.6505,Labour-intensive
+2392,Manufacture of Clay Building Materials,290692,0.5755,Labour-intensive
+1512,"Manufacture of Luggage, Handbags and the Like, Saddlery and Harness",312897,0.8665,Labour-intensive
+1410,"Manufacture of Wearing Apparel, Except Fur Apparel",335978,0.6061,Labour-intensive
+1430,Manufacture of Knitted and Crocheted Apparel,361723,0.5951,Labour-intensive
+1520,Manufacture of Footwear,417896,0.6977,Labour-intensive
+2816,Manufacture of Lifting and Handling Equipment,475595,0.586,Labour-intensive
+1393,Manufacture of Carpets and Rugs,501332,0.544,Labour-intensive
+3092,Manufacture of Bicycles and Invalid Carriages,503067,0.5234,Labour-intensive
+3230,Manufacture of Sports Goods,508249,0.5834,Labour-intensive
+2817,Manufacture of Office Machinery and Equipment (except Computers and Peripheral Equipment),513889,0.5508,Labour-intensive
+1420,Manufacture of Articles of Fur,523932,0.4407,Labour-intensive
+1313,Finishing of Textiles,538783,0.5857,Labour-intensive
+3211,Manufacture of Jewellery and Related Articles,555067,0.3811,Measures disagree
+3012,Building of Pleasure and Sporting Boats,569136,0.388,Measures disagree
+3290,Other Manufacturing N.e.c.,586570,0.3584,Measures disagree
+3220,Manufacture of Musical Instruments,587269,0.5176,Labour-intensive
+2593,"Manufacture of Cutlery, Hand Tools and General Hardware",676122,0.4554,Labour-intensive
+3099,Manufacture of Other Transport Equipment N.e.c.,686891,0.3897,Measures disagree
+1622,Manufacture of Builders' Carpentry and Joinery,742920,0.5301,Labour-intensive
+1623,Manufacture of Wooden Containers,754262,0.5164,Labour-intensive
+2513,"Manufacture of Steam Generators, Except Central Heating Hot Water Boilers",757184,1.1818,Labour-intensive
+2652,Manufacture of Watches and Clocks,782695,0.2492,Measures disagree
+1610,Sawmilling and Planing of Wood,793248,0.3517,Measures disagree
+1392,"Manufacture of Made-up Textile Articles, Except Apparel",819695,0.4769,Labour-intensive
+3240,Manufacture of Games and Toys,822590,0.5093,Labour-intensive
+2815,"Manufacture of Ovens, Furnaces and Furnace Burners",829420,0.3267,Measures disagree
+1394,"Manufacture of Cordage, Rope, Twine and Netting",838181,0.4186,Labour-intensive
+2825,"Manufacture of Machinery for Food, Beverage and Tobacco Processing",872738,0.5334,Labour-intensive
+2733,Manufacture of Wiring Devices,877469,0.3399,Measures disagree
+2512,"Manufacture of Tanks, Reservoirs and Containers of Metal",878141,0.4683,Labour-intensive
+1020,"Processing and Preserving of Fish, Crustaceans and Molluscs",880000,0.534,Labour-intensive
+3100,Manufacture of Furniture,884805,0.5376,Labour-intensive
+2651,"Manufacture of Measuring, Testing, Navigating and Control Equipment",891209,0.4886,Labour-intensive
+2740,Manufacture of Electric Lighting Equipment,907646,0.4426,Labour-intensive
+2826,"Manufacture of Machinery for Textile, Apparel and Leather Production",919331,0.6081,Labour-intensive
+1010,Processing and Preserving of Meat,919931,0.5055,Labour-intensive
+1071,Manufacture of Bakery Products,926925,0.5868,Labour-intensive
+2599,Manufacture of Other Fabricated Metal Products N.e.c.,933365,0.4305,Labour-intensive
+1511,Tanning and Dressing of Leather; Dressing and Dyeing of Fur,934057,0.5947,Labour-intensive
+2812,Manufacture of Fluid Power Equipment,978304,0.4988,Labour-intensive
+1812,Service Activities Related to Printing,986494,0.6148,Labour-intensive
+2592,Treatment and Coating of Metals; Machining,1034556,0.3507,Measures disagree
+2818,Manufacture of Power-driven Hand Tools,1069550,0.4822,Labour-intensive
+3020,Manufacture of Railway Locomotives and Rolling Stock,1084240,0.3465,Measures disagree
+2710,"Manufacture of Electric Motors, Generators, Transformers and Electricity Distribution and Control Apparatus",1090172,0.3904,Measures disagree
+2732,Manufacture of Other Electronic and Electric Wires and Cables,1093001,0.2877,Measures disagree
+1312,Weaving of Textiles,1112066,0.42,Labour-intensive
+2640,Manufacture of Consumer Electronics,1154244,0.4515,Labour-intensive
+2823,Manufacture of Machinery for Metallurgy,1161323,0.3701,Measures disagree
+2821,Manufacture of Agricultural and Forestry Machinery,1167596,0.3265,Measures disagree
+1079,Manufacture of Other Food Products N.e.c.,1175936,0.4049,Labour-intensive
+2395,"Manufacture of Articles of Concrete, Cement and Plaster",1184311,0.4136,Labour-intensive
+1621,Manufacture of Veneer Sheets and Wood-based Panels,1198390,0.432,Labour-intensive
+2829,Manufacture of Other Special-purpose Machinery,1204895,0.4734,Labour-intensive
+1811,Printing,1220142,0.5699,Labour-intensive
+2432,Casting of Non-ferrous Metals,1230607,0.4872,Labour-intensive
+2819,Manufacture of Other General-purpose Machinery,1254935,0.3959,Labour-intensive
+1074,"Manufacture of Macaroni, Noodles, Couscous and Similar Farinaceous Products",1274745,0.403,Labour-intensive
+1061,Manufacture of Grain Mill Products,1283254,0.2746,Measures disagree
+1391,Manufacture of Knitted and Crocheted Fabrics,1285356,0.543,Labour-intensive
+2813,"Manufacture of Other Pumps, Compressors, Taps and Valves",1299343,0.3893,Measures disagree
+3250,Manufacture of Medical and Dental Instruments and Supplies,1302917,0.3611,Measures disagree
+1702,Manufacture of Corrugated Paper and Paperboard and of Containers of Paper and Paperboard,1309612,0.4705,Measures disagree
+2620,Manufacture of Computers and Peripheral Equipment,1320977,0.4955,Measures disagree
+2591,"Forging, Pressing, Stamping and Roll-forming of Metal; Powder Metallurgy",1334673,0.3847,Capital-intensive
+2750,Manufacture of Domestic Appliances,1369726,0.3676,Capital-intensive
+2511,Manufacture of Structural Metal Products,1386817,0.4216,Measures disagree
+1629,"Manufacture of Other Products of Wood; Manufacture of Articles of Cork, Straw and Plaiting Materials",1397043,0.3204,Capital-intensive
+3091,Manufacture of Motorcycles,1403431,0.2539,Capital-intensive
+2822,Manufacture of Metal-forming Machinery and Machine Tools,1410563,0.5058,Measures disagree
+2930,Manufacture of Parts and Accessories for Motor Vehicles,1411588,0.3923,Measures disagree
+1311,Preparation and Spinning of Textile Fibres,1413476,0.4797,Measures disagree
+2023,"Manufacture of Soap and Detergents, Cleaning and Polishing Preparations, Perfumes and Toilet Preparations",1441204,0.2076,Capital-intensive
+1080,Manufacture of Prepared Animal Feeds,1512272,0.329,Capital-intensive
+2220,Manufacture of Plastics Products,1512282,0.3757,Capital-intensive
+2431,Casting of Iron and Steel,1521955,0.3407,Capital-intensive
+1075,Manufacture of Prepared Meals and Dishes,1574742,0.4908,Measures disagree
+2811,"Manufacture of Engines and Turbines, Except Aircraft, Vehicle and Cycle Engines",1597906,0.4042,Measures disagree
+2824,"Manufacture of Machinery for Mining, Quarrying and Construction",1651000,0.3998,Measures disagree
+2399,Manufacture of Other Non-metallic Mineral Products N.e.c.,1704167,0.3325,Capital-intensive
+1030,Processing and Preserving of Fruit and Vegetables,1712180,0.4032,Measures disagree
+2670,Manufacture of Optical Instruments and Photographic Equipment,1712883,0.4635,Measures disagree
+1399,Manufacture of Other Textiles N.e.c.,1716128,0.4263,Measures disagree
+2396,"Cutting, Shaping and Finishing of Stone",1716179,0.161,Capital-intensive
+2391,Manufacture of Refractory Products,1732650,0.3465,Capital-intensive
+2790,Manufacture of Other Electrical Equipment,1736283,0.3221,Capital-intensive
+2920,Manufacture of Bodies (coachwork) for Motor Vehicles; Manufacture of Trailers and Semi-trailers,1743507,0.3022,Capital-intensive
+2393,Manufacture of Other Porcelain and Ceramic Products,1796039,0.3854,Capital-intensive
+2219,Manufacture of Other Rubber Products,1837455,0.4242,Measures disagree
+2520,Manufacture of Weapons and Ammunition,1922471,0.322,Capital-intensive
+1050,Manufacture of Dairy Products,1963952,0.4411,Measures disagree
+3040,Manufacture of Military Fighting Vehicles,1980546,0.2528,Capital-intensive
+2660,"Manufacture of Irradiation, Electromedical and Electrotherapeutic Equipment",1998293,0.3665,Capital-intensive
+1040,Manufacture of Vegetable and Animal Oils and Fats,1998669,0.1625,Capital-intensive
+3030,Manufacture of Air and Spacecraft and Related Machinery,2011710,0.6814,Measures disagree
+2610,Manufacture of Electronic Components and Boards,2079313,0.311,Capital-intensive
+2720,Manufacture of Batteries and Accumulators,2086653,0.369,Capital-intensive
+2814,"Manufacture of Bearings, Gears, Gearing and Driving Elements",2172355,0.3214,Capital-intensive
+2100,"Manufacture of Pharmaceuticals, Medicinal Chemical and Botanical Products",2245069,0.3182,Capital-intensive
+1073,"Manufacture of Cocoa, Chocolate and Sugar Confectionery",2327303,0.4429,Measures disagree
+1709,Manufacture of Other Articles of Paper and Paperboard,2414008,0.3038,Capital-intensive
+1062,Manufacture of Starches and Starch Products,2431081,0.3638,Capital-intensive
+2630,Manufacture of Communication Equipment,2439446,0.3355,Capital-intensive
+2029,Manufacture of Other Chemical Products N.e.c.,2480822,0.3776,Capital-intensive
+3011,Building of Ships and Floating Structures,2542906,0.3475,Capital-intensive
+1103,Manufacture of Malt Liquors and Malt,2646126,0.1743,Capital-intensive
+2731,Manufacture of Fibre Optic Cables,2665666,0.4377,Measures disagree
+2310,Manufacture of Glass and Glass Products,2729069,0.3377,Capital-intensive
+2021,Manufacture of Pesticides and Other Agrochemical Products,2756617,0.2639,Capital-intensive
+1102,Manufacture of Wines,3041631,0.3278,Capital-intensive
+2680,Manufacture of Magnetic and Optical Media,3095796,0.1259,Capital-intensive
+2030,Manufacture of Man-made Fibres,3245688,0.3706,Capital-intensive
+1101,"Distilling, Rectifying and Blending of Spirits",3375300,0.2382,Capital-intensive
+1104,Manufacture of Soft Drinks; Production of Mineral Waters and Other Bottled Waters,3391163,0.2247,Capital-intensive
+1701,"Manufacture of Pulp, Paper and Paperboard",3739180,0.3393,Capital-intensive
+1072,Manufacture of Sugar,4053933,0.4345,Measures disagree
+2910,Manufacture of Motor Vehicles,4585373,0.2422,Capital-intensive
+2022,"Manufacture of Paints, Varnishes and Similar Coatings, Printing Ink and Mastics",4728744,0.2566,Capital-intensive
+2211,Manufacture of Rubber Tyres and Tubes; Retreading and Rebuilding of Rubber Tyres,4837159,0.3267,Capital-intensive
+2011,Manufacture of Basic Chemicals,5305911,0.3101,Capital-intensive
+2410,Manufacture of Basic Iron and Steel,6886218,0.2826,Capital-intensive
+2420,Manufacture of Basic Precious and Other Non-ferrous Metals,6915814,0.1468,Capital-intensive
+2012,Manufacture of Fertilizers and Nitrogen Compounds,8993657,0.3155,Capital-intensive
+2394,"Manufacture of Cement, Lime and Plaster",9073498,0.2182,Capital-intensive
+2013,Manufacture of Plastics and Synthetic Rubber in Primary Forms,11787486,0.2036,Capital-intensive
+1910,Manufacture of Coke Oven Products,17682002,0.113,Capital-intensive
+1920,Manufacture of Refined Petroleum Products,39993999,0.2168,Capital-intensive
